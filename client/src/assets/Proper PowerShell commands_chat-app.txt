@@ -1,0 +1,28 @@
+Proper PowerShell commands
+🧹 Delete node_modules
+Remove-Item -Recurse -Force node_modules
+🧹 Delete package-lock.json
+Remove-Item -Force package-lock.json
+🧹 Delete Vite cache (if exists)
+Remove-Item -Recurse -Force node_modules\.vite
+⚠️ IMPORTANT: Go to correct folder first
+
+Right now you're in:
+
+C:\Users\U S E R\Desktop\chat-app
+
+👉 But your React app is inside client
+
+Go there:
+cd client
+
+So it becomes:
+
+C:\Users\U S E R\Desktop\chat-app\client
+✅ Then run everything together
+cd client
+Remove-Item -Recurse -Force node_modules
+Remove-Item -Force package-lock.json
+npm install react@18.2.0 react-dom@18.2.0 react-router-dom@6
+npm install
+npm run dev
